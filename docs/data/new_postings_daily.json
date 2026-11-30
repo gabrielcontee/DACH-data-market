@@ -19,5 +19,47 @@
   "role_family": "ml engineer",
   "seniority": "mid",
   "n": 2
+ },
+ {
+  "created_date": "2026-11-27T00:00:00.000",
+  "country": "at",
+  "role_family": "ai consultant",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-11-27T00:00:00.000",
+  "country": "at",
+  "role_family": "java backend",
+  "seniority": "senior",
+  "n": 2
+ },
+ {
+  "created_date": "2026-11-27T00:00:00.000",
+  "country": "at",
+  "role_family": "kotlin / spring backend",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-11-28T00:00:00.000",
+  "country": "at",
+  "role_family": "genai / llm",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-11-28T00:00:00.000",
+  "country": "at",
+  "role_family": "kotlin / spring backend",
+  "seniority": "senior",
+  "n": 1
+ },
+ {
+  "created_date": "2026-11-28T00:00:00.000",
+  "country": "at",
+  "role_family": "ml engineer",
+  "seniority": "mid",
+  "n": 1
  }
 ]
