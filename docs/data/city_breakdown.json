@@ -2,40 +2,40 @@
  {
   "country": "at",
   "city": "wien",
-  "n_postings": 51,
-  "avg_age_days": 77.3,
-  "pct_english": 43.1,
-  "pct_agency": 5.9
+  "n_postings": 52,
+  "avg_age_days": 77.7,
+  "pct_english": 42.3,
+  "pct_agency": 7.7
  },
  {
   "country": "at",
   "city": "unknown",
-  "n_postings": 31,
-  "avg_age_days": 64.9,
-  "pct_english": 64.5,
-  "pct_agency": 3.2
- },
- {
-  "country": "at",
-  "city": "salzburg",
-  "n_postings": 6,
-  "avg_age_days": 7.2,
-  "pct_english": 16.7,
-  "pct_agency": 0.0
+  "n_postings": 33,
+  "avg_age_days": 62.9,
+  "pct_english": 60.6,
+  "pct_agency": 3.0
  },
  {
   "country": "at",
   "city": "linz",
   "n_postings": 5,
-  "avg_age_days": 20.8,
+  "avg_age_days": 22.8,
   "pct_english": 0.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "at",
+  "city": "salzburg",
+  "n_postings": 5,
+  "avg_age_days": 10.0,
+  "pct_english": 20.0,
   "pct_agency": 0.0
  },
  {
   "country": "at",
   "city": "graz",
   "n_postings": 4,
-  "avg_age_days": 57.0,
+  "avg_age_days": 59.0,
   "pct_english": 25.0,
   "pct_agency": 50.0
  },
@@ -43,7 +43,7 @@
   "country": "at",
   "city": "innsbruck",
   "n_postings": 3,
-  "avg_age_days": 42.0,
+  "avg_age_days": 44.0,
   "pct_english": 33.3,
   "pct_agency": 0.0
  },
@@ -51,7 +51,7 @@
   "country": "at",
   "city": "schwaz",
   "n_postings": 1,
-  "avg_age_days": 124.0,
+  "avg_age_days": 126.0,
   "pct_english": 0.0,
   "pct_agency": 100.0
  },
@@ -59,15 +59,7 @@
   "country": "at",
   "city": "wels",
   "n_postings": 1,
-  "avg_age_days": 40.0,
-  "pct_english": 0.0,
-  "pct_agency": 0.0
- },
- {
-  "country": "at",
-  "city": "grieskirchen",
-  "n_postings": 1,
-  "avg_age_days": 14.0,
+  "avg_age_days": 42.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -75,7 +67,7 @@
   "country": "at",
   "city": "sankt johann im pongau",
   "n_postings": 1,
-  "avg_age_days": 11.0,
+  "avg_age_days": 13.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -83,7 +75,7 @@
   "country": "at",
   "city": "klagenfurt",
   "n_postings": 1,
-  "avg_age_days": 8.0,
+  "avg_age_days": 10.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  }
