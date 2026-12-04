@@ -1,18 +1,18 @@
 [
  {
   "poster_type": "Direct employer",
-  "n_postings": 99,
-  "pct": 92.5,
-  "avg_age_days": 61.1,
-  "median_age_days": 19,
-  "pct_over_60d": 33.3
+  "n_postings": 104,
+  "pct": 92.9,
+  "avg_age_days": 56.2,
+  "median_age_days": 15,
+  "pct_over_60d": 29.8
  },
  {
   "poster_type": "Recruitment agency",
   "n_postings": 8,
-  "pct": 7.5,
-  "avg_age_days": 44.5,
-  "median_age_days": 33,
+  "pct": 7.1,
+  "avg_age_days": 45.5,
+  "median_age_days": 34,
   "pct_over_60d": 25.0
  }
 ]

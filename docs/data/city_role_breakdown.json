@@ -4,7 +4,7 @@
   "city": "wien",
   "role_family": "java backend",
   "n_postings": 19,
-  "avg_age_days": 56.2,
+  "avg_age_days": 36.3,
   "pct_english": 15.8,
   "pct_agency": 10.5
  },
@@ -13,7 +13,7 @@
   "city": "wien",
   "role_family": "ml engineer",
   "n_postings": 9,
-  "avg_age_days": 113.7,
+  "avg_age_days": 114.7,
   "pct_english": 77.8,
   "pct_agency": 0.0
  },
@@ -21,45 +21,36 @@
   "country": "at",
   "city": "unknown",
   "role_family": "java backend",
-  "n_postings": 8,
-  "avg_age_days": 24.2,
-  "pct_english": 12.5,
+  "n_postings": 9,
+  "avg_age_days": 22.6,
+  "pct_english": 22.2,
   "pct_agency": 0.0
  },
  {
   "country": "at",
   "city": "wien",
   "role_family": "ai engineer",
-  "n_postings": 6,
-  "avg_age_days": 53.5,
-  "pct_english": 66.7,
-  "pct_agency": 0.0
- },
- {
-  "country": "at",
-  "city": "wien",
-  "role_family": "ai consultant",
-  "n_postings": 5,
-  "avg_age_days": 95.0,
-  "pct_english": 20.0,
-  "pct_agency": 20.0
- },
- {
-  "country": "at",
-  "city": "unknown",
-  "role_family": "ai engineer",
-  "n_postings": 5,
-  "avg_age_days": 62.0,
-  "pct_english": 60.0,
+  "n_postings": 7,
+  "avg_age_days": 53.6,
+  "pct_english": 57.1,
   "pct_agency": 0.0
  },
  {
   "country": "at",
   "city": "wien",
   "role_family": "genai / llm",
+  "n_postings": 6,
+  "avg_age_days": 35.5,
+  "pct_english": 50.0,
+  "pct_agency": 16.7
+ },
+ {
+  "country": "at",
+  "city": "wien",
+  "role_family": "ai consultant",
   "n_postings": 5,
-  "avg_age_days": 41.4,
-  "pct_english": 60.0,
+  "avg_age_days": 96.0,
+  "pct_english": 20.0,
   "pct_agency": 20.0
  },
  {
@@ -67,7 +58,7 @@
   "city": "unknown",
   "role_family": "ai consultant",
   "n_postings": 5,
-  "avg_age_days": 18.6,
+  "avg_age_days": 19.6,
   "pct_english": 40.0,
   "pct_agency": 0.0
  },
@@ -76,7 +67,7 @@
   "city": "unknown",
   "role_family": "kotlin / spring backend",
   "n_postings": 4,
-  "avg_age_days": 127.8,
+  "avg_age_days": 128.8,
   "pct_english": 100.0,
   "pct_agency": 25.0
  },
@@ -85,8 +76,17 @@
   "city": "unknown",
   "role_family": "mobile engineer",
   "n_postings": 4,
-  "avg_age_days": 119.8,
+  "avg_age_days": 120.8,
   "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "at",
+  "city": "unknown",
+  "role_family": "ai engineer",
+  "n_postings": 4,
+  "avg_age_days": 73.5,
+  "pct_english": 75.0,
   "pct_agency": 0.0
  },
  {
@@ -94,7 +94,7 @@
   "city": "wien",
   "role_family": "kotlin / spring backend",
   "n_postings": 4,
-  "avg_age_days": 43.8,
+  "avg_age_days": 44.8,
   "pct_english": 50.0,
   "pct_agency": 0.0
  },
@@ -103,7 +103,7 @@
   "city": "unknown",
   "role_family": "genai / llm",
   "n_postings": 4,
-  "avg_age_days": 13.0,
+  "avg_age_days": 14.0,
   "pct_english": 50.0,
   "pct_agency": 0.0
  },
@@ -112,7 +112,7 @@
   "city": "salzburg",
   "role_family": "java backend",
   "n_postings": 4,
-  "avg_age_days": 7.8,
+  "avg_age_days": 8.8,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -120,8 +120,8 @@
   "country": "at",
   "city": "unknown",
   "role_family": "ml engineer",
-  "n_postings": 2,
-  "avg_age_days": 73.0,
+  "n_postings": 3,
+  "avg_age_days": 49.7,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -130,16 +130,25 @@
   "city": "innsbruck",
   "role_family": "kotlin / spring backend",
   "n_postings": 2,
-  "avg_age_days": 61.0,
+  "avg_age_days": 62.0,
   "pct_english": 50.0,
   "pct_agency": 0.0
+ },
+ {
+  "country": "at",
+  "city": "graz",
+  "role_family": "genai / llm",
+  "n_postings": 2,
+  "avg_age_days": 17.5,
+  "pct_english": 50.0,
+  "pct_agency": 50.0
  },
  {
   "country": "at",
   "city": "linz",
   "role_family": "java backend",
   "n_postings": 2,
-  "avg_age_days": 7.5,
+  "avg_age_days": 8.5,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -148,7 +157,7 @@
   "city": "wien",
   "role_family": "mlops",
   "n_postings": 1,
-  "avg_age_days": 307.0,
+  "avg_age_days": 308.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -157,7 +166,7 @@
   "city": "unknown",
   "role_family": "mlops",
   "n_postings": 1,
-  "avg_age_days": 162.0,
+  "avg_age_days": 163.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -166,7 +175,7 @@
   "city": "graz",
   "role_family": "mobile engineer",
   "n_postings": 1,
-  "avg_age_days": 149.0,
+  "avg_age_days": 150.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -175,7 +184,7 @@
   "city": "unknown",
   "role_family": "ios engineer",
   "n_postings": 1,
-  "avg_age_days": 144.0,
+  "avg_age_days": 145.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -184,16 +193,25 @@
   "city": "schwaz",
   "role_family": "ai consultant",
   "n_postings": 1,
-  "avg_age_days": 127.0,
+  "avg_age_days": 128.0,
   "pct_english": 0.0,
   "pct_agency": 100.0
+ },
+ {
+  "country": "at",
+  "city": "wien",
+  "role_family": "mobile engineer",
+  "n_postings": 1,
+  "avg_age_days": 93.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
  },
  {
   "country": "at",
   "city": "linz",
   "role_family": "ai research",
   "n_postings": 1,
-  "avg_age_days": 83.0,
+  "avg_age_days": 84.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -202,7 +220,7 @@
   "city": "graz",
   "role_family": "ai engineer",
   "n_postings": 1,
-  "avg_age_days": 48.0,
+  "avg_age_days": 49.0,
   "pct_english": 0.0,
   "pct_agency": 100.0
  },
@@ -211,34 +229,7 @@
   "city": "wels",
   "role_family": "ai engineer",
   "n_postings": 1,
-  "avg_age_days": 43.0,
-  "pct_english": 0.0,
-  "pct_agency": 0.0
- },
- {
-  "country": "at",
-  "city": "graz",
-  "role_family": "genai / llm",
-  "n_postings": 1,
-  "avg_age_days": 33.0,
-  "pct_english": 100.0,
-  "pct_agency": 100.0
- },
- {
-  "country": "at",
-  "city": "salzburg",
-  "role_family": "ai consultant",
-  "n_postings": 1,
-  "avg_age_days": 15.0,
-  "pct_english": 0.0,
-  "pct_agency": 0.0
- },
- {
-  "country": "at",
-  "city": "sankt johann im pongau",
-  "role_family": "ai consultant",
-  "n_postings": 1,
-  "avg_age_days": 14.0,
+  "avg_age_days": 44.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -247,7 +238,7 @@
   "city": "innsbruck",
   "role_family": "ai consultant",
   "n_postings": 1,
-  "avg_age_days": 13.0,
+  "avg_age_days": 14.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -256,7 +247,7 @@
   "city": "klagenfurt",
   "role_family": "java backend",
   "n_postings": 1,
-  "avg_age_days": 11.0,
+  "avg_age_days": 12.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -265,7 +256,7 @@
   "city": "salzburg",
   "role_family": "genai / llm",
   "n_postings": 1,
-  "avg_age_days": 10.0,
+  "avg_age_days": 11.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -274,7 +265,7 @@
   "city": "linz",
   "role_family": "ai engineer",
   "n_postings": 1,
-  "avg_age_days": 8.0,
+  "avg_age_days": 9.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -283,7 +274,7 @@
   "city": "linz",
   "role_family": "ios engineer",
   "n_postings": 1,
-  "avg_age_days": 8.0,
+  "avg_age_days": 9.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -292,7 +283,7 @@
   "city": "linz",
   "role_family": "ai consultant",
   "n_postings": 1,
-  "avg_age_days": 6.0,
+  "avg_age_days": 7.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -301,7 +292,7 @@
   "city": "graz",
   "role_family": "java backend",
   "n_postings": 1,
-  "avg_age_days": 1.0,
+  "avg_age_days": 2.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -309,6 +300,24 @@
   "country": "at",
   "city": "dornbirn",
   "role_family": "java backend",
+  "n_postings": 1,
+  "avg_age_days": 2.0,
+  "pct_english": 0.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "at",
+  "city": "sankt johann im pongau",
+  "role_family": "ai consultant",
+  "n_postings": 1,
+  "avg_age_days": 1.0,
+  "pct_english": 0.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "at",
+  "city": "salzburg",
+  "role_family": "ai consultant",
   "n_postings": 1,
   "avg_age_days": 1.0,
   "pct_english": 0.0,
