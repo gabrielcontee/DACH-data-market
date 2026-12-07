@@ -46,7 +46,7 @@
   "country": "at",
   "role_family": "genai / llm",
   "seniority": "mid",
-  "n": 1
+  "n": 2
  },
  {
   "created_date": "2026-11-28T00:00:00.000",
@@ -123,6 +123,13 @@
   "country": "at",
   "role_family": "ml engineer",
   "seniority": "senior",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-05T00:00:00.000",
+  "country": "at",
+  "role_family": "ai engineer",
+  "seniority": "mid",
   "n": 1
  }
 ]
