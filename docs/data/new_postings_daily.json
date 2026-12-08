@@ -131,5 +131,26 @@
   "role_family": "ai engineer",
   "seniority": "mid",
   "n": 1
+ },
+ {
+  "created_date": "2026-12-07T00:00:00.000",
+  "country": "at",
+  "role_family": "java backend",
+  "seniority": "senior",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-07T00:00:00.000",
+  "country": "at",
+  "role_family": "ml engineer",
+  "seniority": "senior",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-07T00:00:00.000",
+  "country": "at",
+  "role_family": "mlops",
+  "seniority": "mid",
+  "n": 1
  }
 ]
