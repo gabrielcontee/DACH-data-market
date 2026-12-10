@@ -159,5 +159,12 @@
   "role_family": "mlops",
   "seniority": "mid",
   "n": 1
+ },
+ {
+  "created_date": "2026-12-10T00:00:00.000",
+  "country": "at",
+  "role_family": "ai engineer",
+  "seniority": "mid",
+  "n": 1
  }
 ]

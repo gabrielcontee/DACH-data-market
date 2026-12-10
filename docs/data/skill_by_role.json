@@ -6,8 +6,8 @@
   "n_postings": 34,
   "role_postings": 34,
   "pct_role_postings": 100.0,
-  "avg_age_days": 28.9,
-  "snapshot_date": "2026-12-09T00:00:00.000"
+  "avg_age_days": 29.7,
+  "snapshot_date": "2026-12-10T00:00:00.000"
  },
  {
   "role_family": "java backend",
@@ -16,8 +16,8 @@
   "n_postings": 4,
   "role_postings": 34,
   "pct_role_postings": 11.8,
-  "avg_age_days": 88.0,
-  "snapshot_date": "2026-12-09T00:00:00.000"
+  "avg_age_days": 89.0,
+  "snapshot_date": "2026-12-10T00:00:00.000"
  },
  {
   "role_family": "java backend",
@@ -26,7 +26,7 @@
   "n_postings": 3,
   "role_postings": 34,
   "pct_role_postings": 8.8,
-  "avg_age_days": 10.0,
-  "snapshot_date": "2026-12-09T00:00:00.000"
+  "avg_age_days": 11.0,
+  "snapshot_date": "2026-12-10T00:00:00.000"
  }
 ]

@@ -26,14 +26,14 @@
  {
   "bucket": "61-90 days",
   "sort_key": 5,
-  "n_postings": 6,
-  "pct": 5.4
+  "n_postings": 5,
+  "pct": 4.5
  },
  {
   "bucket": "91-180 days",
   "sort_key": 6,
-  "n_postings": 18,
-  "pct": 16.2
+  "n_postings": 19,
+  "pct": 17.1
  },
  {
   "bucket": "181-365 days",
