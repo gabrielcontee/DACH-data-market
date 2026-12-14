@@ -2,48 +2,48 @@
  {
   "country": "at",
   "city": "wien",
-  "n_postings": 49,
-  "avg_age_days": 68.4,
-  "pct_english": 34.7,
-  "pct_agency": 8.2
+  "n_postings": 46,
+  "avg_age_days": 73.9,
+  "pct_english": 39.1,
+  "pct_agency": 8.7
  },
  {
   "country": "at",
   "city": "unknown",
-  "n_postings": 35,
-  "avg_age_days": 65.7,
-  "pct_english": 57.1,
-  "pct_agency": 2.9
+  "n_postings": 33,
+  "avg_age_days": 71.4,
+  "pct_english": 57.6,
+  "pct_agency": 3.0
  },
  {
   "country": "at",
   "city": "linz",
-  "n_postings": 6,
-  "avg_age_days": 21.7,
+  "n_postings": 5,
+  "avg_age_days": 25.6,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
  {
   "country": "at",
   "city": "salzburg",
-  "n_postings": 6,
-  "avg_age_days": 11.5,
-  "pct_english": 16.7,
+  "n_postings": 5,
+  "avg_age_days": 13.4,
+  "pct_english": 20.0,
   "pct_agency": 0.0
  },
  {
   "country": "at",
   "city": "graz",
-  "n_postings": 5,
-  "avg_age_days": 51.8,
-  "pct_english": 20.0,
-  "pct_agency": 40.0
+  "n_postings": 4,
+  "avg_age_days": 66.5,
+  "pct_english": 25.0,
+  "pct_agency": 50.0
  },
  {
   "country": "at",
   "city": "innsbruck",
   "n_postings": 3,
-  "avg_age_days": 52.7,
+  "avg_age_days": 55.7,
   "pct_english": 66.7,
   "pct_agency": 0.0
  },
@@ -51,7 +51,7 @@
   "country": "at",
   "city": "schwaz",
   "n_postings": 1,
-  "avg_age_days": 135.0,
+  "avg_age_days": 138.0,
   "pct_english": 0.0,
   "pct_agency": 100.0
  },
@@ -59,7 +59,7 @@
   "country": "at",
   "city": "sankt poelten",
   "n_postings": 1,
-  "avg_age_days": 105.0,
+  "avg_age_days": 108.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -67,7 +67,7 @@
   "country": "at",
   "city": "wels",
   "n_postings": 1,
-  "avg_age_days": 51.0,
+  "avg_age_days": 54.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -75,7 +75,7 @@
   "country": "at",
   "city": "sankt johann im pongau",
   "n_postings": 1,
-  "avg_age_days": 8.0,
+  "avg_age_days": 11.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  },
@@ -83,23 +83,7 @@
   "country": "at",
   "city": "klagenfurt",
   "n_postings": 1,
-  "avg_age_days": 4.0,
-  "pct_english": 0.0,
-  "pct_agency": 0.0
- },
- {
-  "country": "at",
-  "city": "moedling",
-  "n_postings": 1,
-  "avg_age_days": 4.0,
-  "pct_english": 0.0,
-  "pct_agency": 0.0
- },
- {
-  "country": "at",
-  "city": "dornbirn",
-  "n_postings": 1,
-  "avg_age_days": 2.0,
+  "avg_age_days": 7.0,
   "pct_english": 0.0,
   "pct_agency": 0.0
  }
