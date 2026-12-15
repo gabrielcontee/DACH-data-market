@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DACH Job Search · iOS, Kotlin/Spring and AI roles</title>
 <meta name="description"
-      content="Weekday job search in Austria for senior iOS,
+      content="Job search in Austria for senior iOS,
                Kotlin/Spring Boot backend and AI roles,
                scored against one CV. Forked from Christoph
                Ruckensteiner's DACH data job market tracker.">
@@ -552,7 +552,7 @@
           in Austria, scored for CV fit</h1>
     </div>
     <p class="sub">
-      Every weekday morning a GitHub Action pulls senior iOS, Kotlin/Spring
+      Every 3 days a GitHub Action pulls senior iOS, Kotlin/Spring
       Boot and AI postings in Austria from the Adzuna API, classifies them
       by title and scores each one against the CV. The table opens on
       Vienna, adverts with no city, and anything that mentions remote.
@@ -587,7 +587,7 @@
             Last updated
           </span>
           <b id="kpi-when">-</b>
-          <span class="sub2">refreshed on weekdays around 06:30 Vienna time</span>
+          <span class="sub2">refreshed every 3 days</span>
         </div>
       </div>
       <div id="kpi" class="ovw-row"></div>
@@ -776,7 +776,7 @@
   <section id="trend-section" hidden>
     <h2>How the market moves over time</h2>
     <p class="note">
-      Every weekday run adds a point; nothing is overwritten. Days open
+      Every run adds a point; nothing is overwritten. Days open
       and posting volume come from the same runs that feed the rest of
       the page. Tracking started with this fork's first run. Shaded days
       had no run (weekends included) and stay empty; nothing is
@@ -1061,7 +1061,7 @@
           Switzerland are not searched, to save API calls; remote roles
           based there do not show up.</li>
       <li><strong>Searches are capped to fit the free API quota.</strong>
-          At most 100 calls per weekday run; big searches keep only their
+          At most 100 calls per run; big searches keep only their
           newest postings, and the run's meta.json lists which.</li>
       <li><strong>The AI numbers are a floor, not a total.</strong>
           Titles that say only "AI" or "KI" without naming a role are

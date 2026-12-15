@@ -1,14 +1,15 @@
 name: data freshness
 
-# Weekday check that the refresh workflow published today's data.
-# refresh.yml runs at 05:30 UTC and stamps docs/data/meta.json with the
-# run date (UTC). If today's date is missing by 09:17 UTC, this opens an
-# issue labelled "stale-data" and fails, and GitHub emails you. The issue
-# closes itself on the first day the data is fresh again.
+# Daily check that the refresh workflow is keeping up. refresh.yml runs
+# every 3 days and stamps docs/data/meta.json with the run date (UTC).
+# GitHub delays scheduled runs by hours, so this allows up to MAX_AGE
+# days (3 days cadence + 1 day of slack) before it fails and GitHub
+# emails you. If issues are enabled it also opens a "stale-data" issue,
+# which closes itself once the data is fresh again.
 
 on:
   schedule:
-    - cron: "17 9 * * 1-5"    # weekdays, like refresh.yml
+    - cron: "17 9 * * *"       # daily
   workflow_dispatch:          # "Run workflow" button for a manual check
 
 permissions:
@@ -21,6 +22,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      MAX_AGE: "4"
     steps:
       - uses: actions/checkout@v4
 
@@ -35,26 +37,28 @@ jobs:
           echo "Data last published $updated, $age day(s) ago"
 
       - name: Data is stale, open or update the issue
-        if: steps.fresh.outputs.age != '0'
+        if: steps.fresh.outputs.age > env.MAX_AGE
         run: |
           updated="${{ steps.fresh.outputs.updated }}"
           age="${{ steps.fresh.outputs.age }}"
           gh label create stale-data --color E56743 \
-            --description "The pipeline did not publish today" 2>/dev/null || true
-          open=$(gh issue list --label stale-data --state open --json number --jq '.[0].number')
+            --description "The pipeline is overdue" 2>/dev/null || true
+          # Issues are disabled on this repo right now, so don't let that
+          # hide the real error below.
+          open=$(gh issue list --label stale-data --state open --json number --jq '.[0].number' || true)
           if [ -z "$open" ]; then
             gh issue create --label stale-data \
               --title "Tracker data is stale: last published $updated" \
-              --body "The daily pipeline has not published since **$updated** ($age day(s) ago). Check the latest run of the refresh data workflow in the Actions tab. This issue closes itself once docs/data/meta.json is from today again."
+              --body "The pipeline (every 3 days) has not published since **$updated** ($age day(s) ago). Check the latest run of the refresh data workflow in the Actions tab. This issue closes itself once docs/data/meta.json is fresh again." || true
           else
-            gh issue comment "$open" --body "Still stale on $(date -u +%F): last published $updated ($age day(s) ago)."
+            gh issue comment "$open" --body "Still stale on $(date -u +%F): last published $updated ($age day(s) ago)." || true
           fi
           echo "::error::Tracker data is $age day(s) old (last published $updated)"
           exit 1
 
       - name: Data is fresh, close any open stale issue
-        if: steps.fresh.outputs.age == '0'
+        if: steps.fresh.outputs.age <= env.MAX_AGE
         run: |
-          for n in $(gh issue list --label stale-data --state open --json number --jq '.[].number'); do
+          for n in $(gh issue list --label stale-data --state open --json number --jq '.[].number' || true); do
             gh issue close "$n" --comment "Data is fresh again: published ${{ steps.fresh.outputs.updated }}."
           done

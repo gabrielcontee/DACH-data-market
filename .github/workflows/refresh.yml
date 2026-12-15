@@ -2,15 +2,18 @@ name: refresh data
 
 # Pulls today's postings from Adzuna, classifies and scores them against
 # the CV, and commits docs/data/ and state/ back to main, which GitHub
-# Pages serves. Weekdays only: Adzuna's free key allows about 2,500
+# Pages serves. Runs once every 3 days: the cron fires daily, and the
+# "Decide whether to run" step skips unless the published data is at
+# least 3 days old (a plain "*/3" cron drifts at month ends, and GitHub
+# delays scheduled runs by hours). Adzuna's free key allows about 2,500
 # calls a month, and each run spends up to ADZUNA_MAX_CALLS of them.
 #
 # Needs two repository secrets: ADZUNA_APP_ID and ADZUNA_APP_KEY.
 
 on:
   schedule:
-    - cron: "30 5 * * 1-5"    # 05:30 UTC = 06:30 Vienna in winter
-  workflow_dispatch:          # "Run workflow" button
+    - cron: "30 5 * * *"      # daily 05:30 UTC; the gate below keeps every 3rd day
+  workflow_dispatch:          # "Run workflow" button, always runs
 
 permissions:
   contents: write
@@ -26,23 +29,47 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Decide whether to run
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Manual run, going ahead"
+            exit 0
+          fi
+          updated=$(python3 -c "import json; print(json.load(open('docs/data/meta.json'))['updated'][:10])")
+          today=$(date -u +%F)
+          age=$(( ( $(date -u -d "$today" +%s) - $(date -u -d "$updated" +%s) ) / 86400 ))
+          if [ "$age" -ge 3 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Data last published $updated ($age days ago), refreshing"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Data last published $updated ($age days ago), skipping until it is 3 days old"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.11"
 
       - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
         run: pip install -r requirements.txt
 
       - name: Run the tests first
+        if: steps.gate.outputs.run == 'true'
         run: pytest tests/ -q
 
       - name: Today's date
+        if: steps.gate.outputs.run == 'true'
         id: day
         run: echo "today=$(date -u +%F)" >> "$GITHUB_OUTPUT"
 
       # A second run on the same day reuses the first run's responses
       # instead of spending API calls again.
       - name: Cache today's API responses
+        if: steps.gate.outputs.run == 'true'
         uses: actions/cache@v4
         with:
           path: raw
@@ -50,6 +77,7 @@ jobs:
           restore-keys: adzuna-raw-${{ steps.day.outputs.today }}-
 
       - name: Fetch and build
+        if: steps.gate.outputs.run == 'true'
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
@@ -59,6 +87,7 @@ jobs:
         run: python src/pipeline.py
 
       - name: Commit the new data
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898733+github-actions[bot]@users.noreply.github.com"

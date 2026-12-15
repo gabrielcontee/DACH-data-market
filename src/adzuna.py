@@ -1,7 +1,7 @@
 """Adzuna search client: the queries, a call budget, and a day cache.
 
 Adzuna's free key allows about 25 calls a minute and 2,500 a month.
-The workflow runs on weekdays (about 22 runs a month), so each run gets
+The workflow runs every 3 days (about 10 runs a month), so each run gets
 MAX_CALLS calls by default and the rest of the month is left for manual
 re-runs. Queries run in the order below; when the budget runs out the
 lower ones are cut short, and meta.json records which.

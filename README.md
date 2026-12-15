@@ -9,7 +9,7 @@
 
 </div>
 
-A weekday snapshot of job postings in Austria that fit one CV: senior iOS,
+A snapshot (refreshed every 3 days) of job postings in Austria that fit one CV: senior iOS,
 Kotlin/Spring Boot backend, and AI roles. Germany and Switzerland are
 switched off for now to save API calls; set `ADZUNA_COUNTRIES` to
 `at,de,ch` in `.github/workflows/refresh.yml` to search them again. Each
@@ -65,8 +65,8 @@ docs/data/*.json  committed by the workflow; state/ keeps the registry
 GitHub Pages      docs/, static, no backend
 ```
 
-`.github/workflows/refresh.yml` runs at 05:30 UTC on weekdays. Adzuna's free
-key allows about 2,500 calls a month, so each run is capped at 100
+`.github/workflows/refresh.yml` checks daily at 05:30 UTC and refreshes the data once every 3 days.
+Adzuna's free key allows about 2,500 calls a month, so each run is capped at 100
 (`ADZUNA_MAX_CALLS`). Big searches keep only their newest postings, and
 `meta.json` lists which ones were cut.
 
