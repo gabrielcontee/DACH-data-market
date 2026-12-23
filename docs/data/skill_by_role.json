@@ -3,30 +3,30 @@
   "role_family": "java backend",
   "skill": "java",
   "skill_category": "language",
-  "n_postings": 35,
-  "role_postings": 35,
+  "n_postings": 33,
+  "role_postings": 33,
   "pct_role_postings": 100.0,
-  "avg_age_days": 31.8,
-  "snapshot_date": "2026-12-20T00:00:00.000"
+  "avg_age_days": 34.9,
+  "snapshot_date": "2026-12-23T00:00:00.000"
  },
  {
   "role_family": "java backend",
   "skill": "javascript",
   "skill_category": "language",
   "n_postings": 5,
-  "role_postings": 35,
-  "pct_role_postings": 14.3,
-  "avg_age_days": 70.8,
-  "snapshot_date": "2026-12-20T00:00:00.000"
+  "role_postings": 33,
+  "pct_role_postings": 15.2,
+  "avg_age_days": 73.8,
+  "snapshot_date": "2026-12-23T00:00:00.000"
  },
  {
   "role_family": "java backend",
   "skill": "accessibility",
   "skill_category": "mobile",
   "n_postings": 3,
-  "role_postings": 35,
-  "pct_role_postings": 8.6,
-  "avg_age_days": 6.0,
-  "snapshot_date": "2026-12-20T00:00:00.000"
+  "role_postings": 33,
+  "pct_role_postings": 9.1,
+  "avg_age_days": 9.0,
+  "snapshot_date": "2026-12-23T00:00:00.000"
  }
 ]
